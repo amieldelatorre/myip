@@ -3,7 +3,7 @@ WORKDIR /app
 RUN apk add --no-cache netcat-openbsd curl bind-tools
 
 
-FROM golang:1.25.3 AS build
+FROM golang:1.25.4 AS build
 RUN useradd -ms /bin/sh -u 1001 app
 USER app
 
