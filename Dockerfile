@@ -1,9 +1,9 @@
-FROM alpine:3.22 AS final
+FROM alpine:3.23 AS final
 WORKDIR /app
 RUN apk add --no-cache netcat-openbsd curl bind-tools
 
 
-FROM golang:1.25.4 AS build
+FROM golang:1.25.5 AS build
 RUN useradd -ms /bin/sh -u 1001 app
 USER app
 
